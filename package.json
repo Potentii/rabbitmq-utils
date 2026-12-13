@@ -1,6 +1,6 @@
 {
 	"name": "@potentii/rabbitmq-utils",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Utils for RabbitMQ",
 	"author": "Guilherme Reginaldo Ruella <potentii@gmail.com>",
 	"license": "MIT",
@@ -48,9 +48,9 @@
 	},
 	"homepage": "https://github.com/Potentii/rabbitmq-utils#readme",
 	"dependencies": {
-		"amqplib": "2.4.4"
+		"amqplib": "^2.4.4"
 	},
 	"devDependencies": {
-		"jest": "30.5.2"
+		"jest": "^30.5.2"
 	}
 }

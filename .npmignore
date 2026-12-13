@@ -1,0 +1,6 @@
+.gitattributes
+.editorconfig
+/tests
+/.idea
+/.github
+/.gitignore

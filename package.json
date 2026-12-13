@@ -1,0 +1,56 @@
+{
+	"name": "@potentii/rabbitmq-utils",
+	"version": "1.0.0",
+	"description": "Utils for RabbitMQ",
+	"author": "Guilherme Reginaldo Ruella <potentii@gmail.com>",
+	"license": "MIT",
+	"type": "module",
+	"main": "main.mjs",
+	"types": "main.d.ts",
+	"exports": {
+		".": {
+			"import": "./main.mjs",
+			"types": "./main.d.ts"
+		}
+	},
+	"scripts": {
+		"test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+	},
+	"jest": {
+		"testEnvironment": "node",
+		"transform": {},
+		"testMatch": [
+			"<rootDir>/tests/**/*.test.mjs"
+		]
+	},
+	"files": [
+		"main.d.ts",
+		"main.mjs",
+		"libs/**/*",
+		"README.md",
+		"LICENSE"
+	],
+	"keywords": [
+		"rabbit",
+		"rabbitmq",
+		"mq",
+		"utils"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Potentii/rabbitmq-utils.git"
+	},
+	"bugs": {
+		"url": "https://github.com/Potentii/rabbitmq-utils/issues"
+	},
+	"homepage": "https://github.com/Potentii/rabbitmq-utils#readme",
+	"dependencies": {
+		"amqplib": "2.4.4"
+	},
+	"devDependencies": {
+		"jest": "30.5.2"
+	}
+}
